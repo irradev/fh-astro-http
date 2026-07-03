@@ -2,3 +2,9 @@ allowBuilds:
   esbuild: true
   node: true
   sharp: true
+  workerd: true
+minimumReleaseAgeExclude:
+  - '@astrojs/cloudflare@14.1.1'
+  - '@astrojs/internal-helpers@0.10.1'
+  - miniflare@4.20260701.0
+  - wrangler@4.107.0
